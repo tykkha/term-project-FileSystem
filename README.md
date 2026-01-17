@@ -29,10 +29,8 @@ Each .c and .h file must have a standard header as defined below.  Make sure to 
 
 ```
 /**************************************************************
-* Class::  CSC-415-0# Spring 2025
+* Class::  CSC-415 2025
 * Name::
-* Student IDs::
-* GitHub-Name::
 * Group-Name::
 * Project:: Basic File System
 *

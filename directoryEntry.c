@@ -1,9 +1,7 @@
 /**************************************************************
-* Class::  CSC-415-01 Spring 2024
-* Name:: Alison John, Joe Adam, Sergio Aguilar 
-* Student IDs:: 921183754, 923740048, 921140724
-* GitHub-Name:: Sequoia
-* Group-Name:: Jadam000
+* Class::  CSC-415 2025
+* Name:: Joe, Connor, Alison, Sergio
+* Group-Name:: Sequoia
 * Project:: Basic File System
 *
 * File:: mfs.h

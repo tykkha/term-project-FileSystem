@@ -1,8 +1,6 @@
 /**************************************************************
-* Class::  CSC-415-01 Spring 2025
-* Name:: Joe Adam, Alison John, Sergio Aguilar, Connor Moore
-* Student IDs:: 923740048, 921183754, 921140724, 921995422
-* GitHub-Name:: Jadam000
+* Class::  CSC-415 2025
+* Name:: Joe, Connor, Alison, Sergio
 * Group-Name:: Sequoia
 * Project:: Basic File System
 *
